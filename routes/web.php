@@ -1,6 +1,7 @@
 <?php
 
 use App\Livewire\Index;
+use App\Livewire\IndexFilmes;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -18,3 +19,6 @@ Route::middleware([
 });
 
 Route::get('/users', Index::class);
+
+
+Route::get('/filmes', IndexFilmes::class);
